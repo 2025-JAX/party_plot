@@ -1,0 +1,20 @@
+# The Grand Lawn
+
+> Fictional demo profile for a luxury outdoor party plot and event venue concept in Ahmedabad, Gujarat, India.
+
+## Business summary
+- Name: The Grand Lawn
+- Category: Outdoor event venue / party plot
+- Demo locality: Sola, Ahmedabad, Gujarat, India
+- Demo street address: 101 Celebration Avenue, Near Science City Road, Sola, Ahmedabad, Gujarat 380060
+- Demo phone: +91 00000 00000 (not a working number)
+- Website: https://www.thegrandlawn-ahmedabad.example/
+
+## Events
+Weddings, receptions, engagements, garba nights, sangeet, mehendi, birthdays, anniversaries and corporate events.
+
+## Enquiries
+The website includes an enquiry form intended to start a WhatsApp conversation after a real venue WhatsApp number is configured.
+
+## Important accuracy note
+This is a fictional website demo. Address, telephone, opening hours, capacity, amenities, reviews, photos and domain are illustrative and are not verified facts about a real venue. Replace all demo details with accurate business information before publishing or using this content for local search listings.
